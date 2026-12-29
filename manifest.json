@@ -1,0 +1,13 @@
+{
+  "name": "Gym Guide",
+  "short_name": "Gym Guide",
+  "description": "A free exercise library, weekly planner and training log.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101713",
+  "theme_color": "#101713",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
